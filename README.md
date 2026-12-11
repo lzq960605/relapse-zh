@@ -1,5 +1,10 @@
 # Relapse 网页越狱 · 简体中文版
 
+![固件](https://img.shields.io/badge/%E5%9B%BA%E4%BB%B6-7.00%20--%2013.60-blue)
+![界面](https://img.shields.io/badge/%E7%95%8C%E9%9D%A2-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-green)
+![基于](https://img.shields.io/badge/%E5%9F%BA%E4%BA%8E-soniciso1%2Frelapse-orange)
+
+
 基于 [soniciso1/relapse](https://github.com/soniciso1/relapse)（作者 j0rdy & soniciso1）的**简体中文汉化版**，支持 PS5 固件 **7.00 – 13.60**（10.60 / 11.40 例外）。
 
 **汉化：余温 · <https://github.com/lzq960605>**
@@ -39,7 +44,6 @@ sudo python3 -m http.server 80
 4. 设置 › **用户指南与提示** → 打开就是越狱页面 → 点 Jailbreak
 5. 等它跑完，出现插件菜单，先点 **WebKit Autoloader Installer**（装完以后首页多一个磁贴，点它就自动越狱，不用再改 DNS）
 
-**保姆级图文教程**：群里发（图片版里画着服务器 IP，仓库不放）
 
 ## 和原项目的区别
 
