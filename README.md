@@ -39,7 +39,7 @@ sudo python3 -m http.server 80
 4. 设置 › **用户指南与提示** → 打开就是越狱页面 → 点 Jailbreak
 5. 等它跑完，出现插件菜单，先点 **WebKit Autoloader Installer**（装完以后首页多一个磁贴，点它就自动越狱，不用再改 DNS）
 
-**保姆级图文教程**：[`guide/PS5网页越狱教程-小白版.png`](guide/PS5网页越狱教程-小白版.png)
+**保姆级图文教程**：群里发（图片版里画着服务器 IP，仓库不放）
 
 ## 和原项目的区别
 
@@ -48,7 +48,7 @@ sudo python3 -m http.server 80
 | 界面语言 | 英文 | **简体中文**（主页 / 越狱页 / 插件菜单 / 提示 / 跑码日志） |
 | 跑码日志 | `THREAD-LIST-WALK ...` | `线程·遍历列表 ...`（129 个阶段标签已映射） |
 | 插件菜单 | 15 个条目 | 精选 7 个 + 中文说明 + **日版改中文** |
-| 教程 | 无 | 越狱前检查页（6 张实拍）+ 图片教程 |
+| 教程 | 无 | 越狱前检查页（6 张实拍，已内置在站点里） |
 | 插件版本 | 较旧 | WebKit Autoloader 0.9.1 / syslang 0.4 / pldmgr 0.5.2 / ShadowMountPlus 1.7beta12 / kstuff-lite 1.11 / ps5upload 13.1.27 |
 
 ## 汉化改了什么
